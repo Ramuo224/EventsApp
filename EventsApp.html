@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exemple de page HTML5 bien structurée avec des balises sémantiques.">
+  <title>Accueil - Mon site web</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <p>Paragraphe</p>
+    <h1>Toute l'actualité des evenements de Swiss Umef</h1>
+
+  <header>
+    <a href="/">Mon Site</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+
+    <section id="articles" aria-labelledby="titre-articles">
+      <h2 id="titre-articles">Derniers articles</h2>
+
+      <article>
+        <h3>Titre du premier article</h3>
+        <p>Résumé ou texte de l'article avec un <a href="/article-1">lien vers la suite</a>.</p>
+      </article>
+    </section>
+
+    <aside aria-label="Informations complémentaires">
+      <h2>À propos</h2>
+      <p>Bloc annexe lié au contenu principal.</p>
+    </aside>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; 2026 Mon Site. Tous droits réservés.</p>
+    <a href="mailto:contact@exemple.fr">Nous contacter</a>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
